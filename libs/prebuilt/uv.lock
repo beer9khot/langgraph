@@ -310,6 +310,7 @@ requires-dist = [
 dev = [
     { name = "httpx" },
     { name = "jupyter" },
+    { name = "langchain-anthropic" },
     { name = "langchain-core", specifier = ">=1.0.0" },
     { name = "langgraph-checkpoint", editable = "../checkpoint" },
     { name = "langgraph-checkpoint-postgres", editable = "../checkpoint-postgres" },
@@ -343,6 +344,7 @@ lint = [
 ]
 test = [
     { name = "httpx" },
+    { name = "langchain-anthropic" },
     { name = "langchain-core", specifier = ">=1.0.0" },
     { name = "langgraph-checkpoint", editable = "../checkpoint" },
     { name = "langgraph-checkpoint-postgres", editable = "../checkpoint-postgres" },
